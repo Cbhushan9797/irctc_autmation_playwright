@@ -1,0 +1,30 @@
+[
+  {
+    "name": "SHANKAR LAL",
+    "age": "54",
+    "gender": "Male",
+    "berth": "Lower",
+    "food": "Veg"
+  },
+  {
+    "name": "REKHA",
+    "age": "45",
+    "gender": "Female",
+    "berth": "Upper",
+    "food": "Non-Veg"
+  },
+   {
+    "name": "CHANDRA BHUSHAN",
+    "age": "24",
+    "gender": "MALE",
+    "berth": "Upper",
+    "food": "Non-Veg"
+  },
+   {
+    "name": "BHARAT BHUSHAN",
+    "age": "20",
+    "gender": "MALE",
+    "berth": "Upper",
+    "food": "Non-Veg"
+  }
+]
